@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\net\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F5613F9-0E2C-4304-98ED-19E89F0408AD}|src\\EmployeeService.API\\EmployeeService.API.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F5613F9-0E2C-4304-98ED-19E89F0408AD}|src\\EmployeeService.API\\EmployeeService.API.csproj|solutionrelative:src\\employeeservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F5613F9-0E2C-4304-98ED-19E89F0408AD}|src\\EmployeeService.API\\EmployeeService.API.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F5613F9-0E2C-4304-98ED-19E89F0408AD}|src\\EmployeeService.API\\EmployeeService.API.csproj|solutionrelative:src\\employeeservice.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722724F-39E3-4EE3-8202-68EB544F20F4}|src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.infrastructure\\services\\employeeserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7722724F-39E3-4EE3-8202-68EB544F20F4}|src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj|solutionrelative:src\\employeeservice.infrastructure\\services\\employeeserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7722724F-39E3-4EE3-8202-68EB544F20F4}|src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.infrastructure\\employeeservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7722724F-39E3-4EE3-8202-68EB544F20F4}|src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj|solutionrelative:src\\employeeservice.infrastructure\\employeeservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD47D73D-6B42-4B09-A5F3-352E15B0886D}|src\\EmployeeService.Application\\EmployeeService.Application.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.application\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD47D73D-6B42-4B09-A5F3-352E15B0886D}|src\\EmployeeService.Application\\EmployeeService.Application.csproj|solutionrelative:src\\employeeservice.application\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD47D73D-6B42-4B09-A5F3-352E15B0886D}|src\\EmployeeService.Application\\EmployeeService.Application.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD47D73D-6B42-4B09-A5F3-352E15B0886D}|src\\EmployeeService.Application\\EmployeeService.Application.csproj|solutionrelative:src\\employeeservice.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD47D73D-6B42-4B09-A5F3-352E15B0886D}|src\\EmployeeService.Application\\EmployeeService.Application.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.application\\employeeservice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CD47D73D-6B42-4B09-A5F3-352E15B0886D}|src\\EmployeeService.Application\\EmployeeService.Application.csproj|solutionrelative:src\\employeeservice.application\\employeeservice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F36902-4620-4606-BB00-EEF485ECA7DB}|src\\EmployeeService.Domain\\EmployeeService.Domain.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F36902-4620-4606-BB00-EEF485ECA7DB}|src\\EmployeeService.Domain\\EmployeeService.Domain.csproj|solutionrelative:src\\employeeservice.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F36902-4620-4606-BB00-EEF485ECA7DB}|src\\EmployeeService.Domain\\EmployeeService.Domain.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.domain\\employeeservice.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{18F36902-4620-4606-BB00-EEF485ECA7DB}|src\\EmployeeService.Domain\\EmployeeService.Domain.csproj|solutionrelative:src\\employeeservice.domain\\employeeservice.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F5613F9-0E2C-4304-98ED-19E89F0408AD}|src\\EmployeeService.API\\EmployeeService.API.csproj|c:\\users\\admin\\desktop\\net\\src\\employeeservice.api\\employeeservice.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3F5613F9-0E2C-4304-98ED-19E89F0408AD}|src\\EmployeeService.API\\EmployeeService.API.csproj|solutionrelative:src\\employeeservice.api\\employeeservice.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj",
+              "RelativeToolTip": "src\\EmployeeService.Infrastructure\\EmployeeService.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T07:29:27.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Infrastructure\\Services\\EmployeeServiceImpl.cs",
+              "RelativeDocumentMoniker": "src\\EmployeeService.Infrastructure\\Services\\EmployeeServiceImpl.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Infrastructure\\Services\\EmployeeServiceImpl.cs",
+              "RelativeToolTip": "src\\EmployeeService.Infrastructure\\Services\\EmployeeServiceImpl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:24:42.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Application\\Interfaces\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "src\\EmployeeService.Application\\Interfaces\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Application\\Interfaces\\IEmployeeService.cs",
+              "RelativeToolTip": "src\\EmployeeService.Application\\Interfaces\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:17:18.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\EmployeeService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.API\\Program.cs",
+              "RelativeToolTip": "src\\EmployeeService.API\\Program.cs",
+              "ViewState": "AgIAABMAAABAMTMzMzMbwCEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:53:04.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.API\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "src\\EmployeeService.API\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.API\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "src\\EmployeeService.API\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:30:57.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Application\\DTOs\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "src\\EmployeeService.Application\\DTOs\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Application\\DTOs\\EmployeeDto.cs",
+              "RelativeToolTip": "src\\EmployeeService.Application\\DTOs\\EmployeeDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAABaPQoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:16:09.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeService.Application",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Application\\EmployeeService.Application.csproj",
+              "RelativeDocumentMoniker": "src\\EmployeeService.Application\\EmployeeService.Application.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Application\\EmployeeService.Application.csproj",
+              "RelativeToolTip": "src\\EmployeeService.Application\\EmployeeService.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T06:15:43.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Domain\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "src\\EmployeeService.Domain\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Domain\\Entities\\Employee.cs",
+              "RelativeToolTip": "src\\EmployeeService.Domain\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAsAAACAmZmZmZkVwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:15:06.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeService.Domain",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Domain\\EmployeeService.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\EmployeeService.Domain\\EmployeeService.Domain.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.Domain\\EmployeeService.Domain.csproj",
+              "RelativeToolTip": "src\\EmployeeService.Domain\\EmployeeService.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T06:10:54.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeService.API.http",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.API\\EmployeeService.API.http",
+              "RelativeDocumentMoniker": "src\\EmployeeService.API\\EmployeeService.API.http",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\net\\src\\EmployeeService.API\\EmployeeService.API.http",
+              "RelativeToolTip": "src\\EmployeeService.API\\EmployeeService.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-05T06:00:09.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

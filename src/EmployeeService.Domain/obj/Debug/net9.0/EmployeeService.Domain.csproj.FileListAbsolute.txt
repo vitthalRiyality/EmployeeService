@@ -1,0 +1,12 @@
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\bin\Debug\net9.0\EmployeeService.Domain.deps.json
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\bin\Debug\net9.0\EmployeeService.Domain.dll
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\bin\Debug\net9.0\EmployeeService.Domain.pdb
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\EmployeeService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\EmployeeService.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\EmployeeService.Domain.AssemblyInfo.cs
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\EmployeeService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\EmployeeService.Domain.sourcelink.json
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\EmployeeService.Domain.dll
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\refint\EmployeeService.Domain.dll
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\EmployeeService.Domain.pdb
+C:\Users\Admin\Desktop\net\src\EmployeeService.Domain\obj\Debug\net9.0\ref\EmployeeService.Domain.dll

@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\bin\Debug\net9.0\EmployeeService.Application.deps.json
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\bin\Debug\net9.0\EmployeeService.Application.dll
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\bin\Debug\net9.0\EmployeeService.Application.pdb
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\bin\Debug\net9.0\EmployeeService.Domain.dll
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\bin\Debug\net9.0\EmployeeService.Domain.pdb
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.AssemblyInfo.cs
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.sourcelink.json
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\Employee.D9B3E978.Up2Date
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.dll
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\refint\EmployeeService.Application.dll
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\EmployeeService.Application.pdb
+C:\Users\Admin\Desktop\net\src\EmployeeService.Application\obj\Debug\net9.0\ref\EmployeeService.Application.dll
